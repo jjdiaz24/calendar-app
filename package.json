@@ -4,11 +4,11 @@
   "private": true,
   "description": "A beautiful, modern calendar application built with Next.js and React",
   "keywords": ["nextjs", "react", "typescript", "calendar", "events", "tailwindcss"],
-  "author": "Your Name",
-  "homepage": "https://github.com/yourusername/calendar-app",
+  "author": "jjdiaz24",
+  "homepage": "https://github.com/jjdiaz24/calendar-app",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/calendar-app.git"
+    "url": "https://github.com/jjdiaz24/calendar-app.git"
   },
   "engines": {
     "node": ">=24.3.0",

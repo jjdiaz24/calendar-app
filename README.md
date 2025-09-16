@@ -29,7 +29,7 @@ A modern, responsive calendar application built with Next.js, React, and TypeScr
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/jjdiaz24/calendar-app.git
    cd calendar-app
    ```
 
